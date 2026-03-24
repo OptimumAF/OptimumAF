@@ -1,58 +1,92 @@
 # **Avery Fernandez**  
-Software Engineer | AI & ML Enthusiast | HPC & Embedded Systems Developer  
+Software Engineer | Founding Engineer | Systems & Infrastructure  
 
 ---
 
 ## **About Me**  
-I am a software engineer and researcher with a strong focus on AI, high-performance computing, embedded systems, and full-stack development. My work involves developing AI-powered applications, optimizing parallel computing solutions, and building intelligent systems for research and practical applications.
+I am a software engineer and founding engineer focused on building and scaling production systems across cloud infrastructure, backend services, and full-stack applications. I specialize in taking products from zero to production, designing reliable systems, and owning architecture end-to-end.
+
+While my professional work centers on infrastructure and backend engineering, I actively build AI/ML systems in my free time, with a focus on LLMs, data pipelines, and applied machine learning.
 
 ---
 
 ## **Currently Working On**  
-- Expanding the capabilities of local LLM APIs using LlamaCPP and Mixtral  
-- Developing AI-powered chatbots for academic and research institutions  
-- Building large-scale data visualization dashboards for scientific publications and repositories  
-- Optimizing parallel computing solutions for HPC and research projects  
+- Building and scaling production systems at F4 Industries  
+- Designing secure cloud infrastructure and CI/CD pipelines on GCP  
+- Developing backend services in Rust and Python for real-world applications  
+- Exploring AI/ML systems and LLM applications in personal projects  
+
+---
+
+## **Experience**  
+
+### **Founding Engineer @ F4 Industries (YC S25)**  
+- Built and scaled production systems, transitioning prototypes into Rust-based services  
+- Architected full GCP backend infrastructure (auth, licensing, secure services)  
+- Owned CI/CD pipelines and deployment for multiple live customer-facing products  
+- Developed core systems including OCR/PDF pipelines, file processing, and backend services  
+
+### **Consultant @ Pariveda**  
+- Delivered features for enterprise React + Nx applications hosted on AWS  
+- Built licensing and subscription systems with Stripe for multi-tenant platforms  
+- Developed admin tooling and improved UI/UX across client-facing systems  
+
+### **Team Lead / Software Engineer @ University of Alabama Libraries**  
+- Led development of software, ML systems, and APIs across 20+ research projects  
+- Built data pipelines, OCR systems, and large-scale analysis tools  
+- Developed and deployed LLM-powered applications and evaluated local models  
+- Created HPC workflows using multiprocessing and parallel computing  
+
+---
+
+## **Projects (AI / ML – Personal Work)**  
+- **Penny (AI Financial Advisor)**  
+  AI system that analyzes transaction data and generates personalized financial insights  
+
+- **LLM API (Local + Cloud Hybrid)**  
+  REST API for running LLMs (Llama, Mixtral) locally for privacy-focused workflows  
+
+- **PubMed Dashboard**  
+  Data platform processing thousands of research papers with real-time visualization  
+
+- **Library AI Chatbot (RAG)**  
+  Full-stack chatbot using embeddings and retrieval-augmented generation  
 
 ---
 
 ## **Currently Learning**  
-- Advanced LLM fine-tuning and Retrieval-Augmented Generation (RAG)  
-- Low-level programming and embedded systems for avionics and robotics  
-- AI-driven optimization techniques for real-world applications  
-- Game development with AI-driven agents  
+- Distributed systems design and fault-tolerant architectures  
+- Low-level performance optimization in Rust  
+- Advanced LLM systems, evaluation, and retrieval techniques  
+- Scalable data infrastructure and streaming systems  
 
 ---
 
 ## **Looking to Collaborate On**  
-- AI/ML projects involving LLMs, computer vision, NLP, or automation  
-- HPC and distributed computing research to optimize large-scale computations  
-- Embedded systems development for robotics, avionics, and IoT  
-- AI-driven game development and AI-accelerated applications  
-
----
-
-## **Looking for Help With**  
-- AI agent-driven games  
-- AI-accelerated applications  
+- Backend-heavy or infrastructure-focused projects  
+- Distributed systems and scalable platforms  
+- AI/ML projects (LLMs, data pipelines) on the side  
 
 ---
 
 ## **Areas of Expertise**  
-- Machine Learning, AI, and Large Language Models (LLMs)  
+- Distributed Systems and Cloud Infrastructure (GCP, AWS, CI/CD)  
+- Backend Engineering (Rust, Python, APIs, Microservices)  
+- System Design and Production Architecture  
 - High-Performance Computing and Parallel Processing  
-- Full-stack development (Python, Flask, Django, JavaScript, SQL)  
-- Embedded Systems and Avionics Engineering  
-- AI-powered chatbots and automation  
+- AI/ML Systems (personal projects)  
+
+---
+
+## **Tech Stack**  
+**Languages:** Rust, Python, TypeScript, JavaScript, C/C++  
+**Backend:** FastAPI, Flask, REST APIs, Microservices  
+**Cloud:** GCP, AWS, Terraform, CI/CD  
+**Frontend:** React, HTML/CSS  
+**Data/ML:** PyTorch, TensorFlow, OpenCV, LLMs  
+**Tools:** Docker, GitHub Actions, OAuth/JWT, Stripe  
 
 ---
 
 ## **How to Reach Me**  
-**Email:** [amfernandez7@crimson.ua.edu](mailto:amfernandez7@crimson.ua.edu)  
-**LinkedIn:** [linkedin.com/in/avery-fernandez](https://www.linkedin.com/in/avery-fernandez/)  
-**Portfolio:** [www.optimumaf.com](https://www.optimumaf.com)  
-
----
-
-## **Fun Fact**  
-I once designed and built an avionics system for a NASA Student Launch rocket, integrating real-time tracking, navigation, and AI-powered image processing in just four hours—during a tornado warning.  
+**LinkedIn:** https://www.linkedin.com/in/avery-fernandez/  
