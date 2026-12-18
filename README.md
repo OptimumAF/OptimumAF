@@ -4,7 +4,7 @@
 
 I build production desktop applications, multi-tenant cloud services, and software that uses computer vision or language models. I’m based in Las Vegas and open to local roles and remote teams that can hire in Nevada.
 
-[Portfolio](https://optimumaf.com/) · [Résumé](https://optimumaf.com/Avery_Fernandez_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/avery-fernandez/) · [Email](mailto:optimumaftech@gmail.com)
+[Portfolio](https://optimumaf.com/) · [Résumé](https://optimumaf.com/Avery_Fernandez_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/avery-fernandez/) · [Email](mailto:avery@optimumaf.com)
 
 ## F4 Industries · Founding Engineer · Sep 2025 – Dec 2026
 
