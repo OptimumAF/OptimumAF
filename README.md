@@ -1,3 +1,5 @@
+![Crimson AF monogram in the sun over Red Rock Canyon](./assets/red-rock-af.png)
+
 # Avery Fernandez
 
 **Software Engineer · Rust, Cloud & Applied AI**
