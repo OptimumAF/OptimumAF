@@ -6,7 +6,7 @@
 
 I build desktop applications in Rust and the cloud services behind them. I’m based in Las Vegas and open to local roles or remote work from Nevada.
 
-[Selected projects](#selected-projects) · [Portfolio](https://optimumaf.com/) · [Résumé](https://optimumaf.com/Avery_Fernandez_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/avery-fernandez/) · [Email](mailto:avery@optimumaf.com)
+[Projects](#selected-projects) · [Portfolio](https://optimumaf.com/) · [Résumé](https://optimumaf.com/Avery_Fernandez_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/avery-fernandez/) · [Email](mailto:avery@optimumaf.com)
 
 ## Experience
 
