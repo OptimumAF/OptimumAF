@@ -45,10 +45,21 @@ As a student, I led software development for **20+ faculty research projects**. 
 
 ## Selected projects
 
-- [**LocalLore**](https://github.com/OptimumAF/LocalLore) — Rust narrative engine for Windows. The review build runs llama.cpp locally and saves branchable story state across sessions.
-- [**WhatShouldIPlay**](https://github.com/OptimumAF/WhatShouldIPlay) · [Live app](https://optimumaf.github.io/WhatShouldIPlay/) — React/TypeScript web app and Rust/Dioxus desktop app with local game discovery, scheduled data refreshes, and automated native releases.
-- [**Circadian Predictive Coding**](https://github.com/OptimumAF/Circadian-Predictive-Coding) · [Portfolio case study](https://optimumaf.com/projects/circadian-predictive-coding/) — Reproducible NumPy and PyTorch experiments on adaptive wake and sleep cycles and model capacity.
-- [**WhatAnimeShouldIWatch**](https://github.com/OptimumAF/WhatAnimeShouldIWatch) — SQLite ingestion and recommendation graph pipeline with TypeScript and Rust clients.
-- [**ARC Cleaner**](https://optimumaf.com/projects/arc-cleaner/) — Rust/Dioxus Windows app with API request pacing, retry, caching, diagnostics, and a local-data fallback.
+[**LocalLore**](https://github.com/OptimumAF/LocalLore) · [Case study](https://optimumaf.com/projects/locallore/) · [Steam page](https://store.steampowered.com/app/5780070/LocalLore/)<br>I lead development of a Windows story game where characters remember what they witnessed. The Rust engine saves each move before generating dialogue locally with llama.cpp. If a reply fails, retrying it won’t repeat the move.
+
+[**WhatShouldIPlay**](https://github.com/OptimumAF/WhatShouldIPlay) · [Try it live](https://optimumaf.github.io/WhatShouldIPlay/)<br>Choose a game by genre, play mode, and time available. I built the React and TypeScript web app, a Rust desktop client that finds installed games, and a catalog refresh job that can switch sources if a feed fails.
+
+[**Circadian Predictive Coding**](https://github.com/OptimumAF/Circadian-Predictive-Coding) · [Experiment](https://optimumaf.com/projects/circadian-predictive-coding/)<br>Can a model learn a revised workflow without forgetting the original? I tested alternating wake and sleep cycles in NumPy and PyTorch. A dashboard shows which tasks each model retains, loses, or relearns.
+
+[**PoE 2 Campaign Overlay**](https://github.com/OptimumAF/poe2-campaign-overlay) · [Release](https://github.com/OptimumAF/poe2-campaign-overlay/releases/latest)<br>I built a Windows overlay in Rust that reads the game log to track campaign progress. Stable objective IDs let players update the guide without losing their checkmarks.
+
+### Web and Android apps
+
+- [**Latter Day Learning**](https://latter-day-learning-scripture-study.pages.dev/) — Study offline and sync later. The app saves progress and queues each update in one IndexedDB transaction. The server counts retried updates only once. [Sync design](https://optimumaf.com/projects/latter-day-learning/)
+- [**MyRecipes**](https://optimumaf.com/projects/myrecipes/) — A Flutter cookbook that turns recipe photos into editable drafts. I fixed a bug where TalkBack read “¼ cup” as “four cups” and verified the correction on Android.
+- [**BoredBundle**](https://optimumaf.com/apps/#boredbundle) — Switch between 32 offline games and pick up each one where you left off. I wrote a SQLite test to verify that all 32 saves survive a process restart.
+- [**Cards Companion**](https://optimumaf.com/apps/#cards-companion) — Correct an earlier hand and the scorekeeper recalculates later totals, including carryover penalties in Spades.
+
+[Browse all projects](https://optimumaf.com/projects/)
 
 **First place, PNC Fintech Challenge (2024)** — I co-built a Flask and SQL budgeting assistant using OpenAI.
