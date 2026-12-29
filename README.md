@@ -4,16 +4,44 @@
 
 **Software Engineer · Rust, Cloud & Applied AI**
 
-I build production desktop applications, multi-tenant cloud services, and software that uses computer vision or language models. I’m based in Las Vegas and open to local roles and remote teams that can hire in Nevada.
+I build desktop applications in Rust and the cloud services behind them. I’m based in Las Vegas and open to local roles or remote work from Nevada.
 
-[Portfolio](https://optimumaf.com/) · [Résumé](https://optimumaf.com/Avery_Fernandez_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/avery-fernandez/) · [Email](mailto:avery@optimumaf.com)
+[Selected projects](#selected-projects) · [Portfolio](https://optimumaf.com/) · [Résumé](https://optimumaf.com/Avery_Fernandez_Resume.pdf) · [LinkedIn](https://www.linkedin.com/in/avery-fernandez/) · [Email](mailto:avery@optimumaf.com)
 
-## F4 Industries · Founding Engineer · Sep 2025 – Dec 2026
+## Experience
 
-- Led development of a production Rust/Dioxus Windows app for PDF and CAD import, drawing review, redlining, and reporting.
-- Cut backend upload time on a 204-PDF benchmark from **423 to 144 seconds (66%)**, with matching file hashes, sizes, and page counts.
-- Built multi-tenant Google Cloud services with Cloud Run, Firestore, and Terraform, and automated Windows installers, updates, and smoke tests with GitHub Actions and Cloud Build.
-- Integrated OpenCV and ONNX Runtime for drawing segmentation and symbol recognition.
+### F4 Industries (YC S25)
+
+**Founding Engineer** · Sep 2025 – Dec 2026
+
+As F4’s first founding engineer, I led development of a Windows app for reviewing manufacturing drawings. I owned cloud architecture and deployment decisions.
+
+- Built F4’s Google Cloud infrastructure with Terraform, separating environments and isolating tenant data across Cloud Run and Firestore.
+- Developed markup and reporting tools for PDF and CAD drawings in Rust and Dioxus. Integrated OpenCV and ONNX Runtime to segment drawings and recognize symbols.
+- Reorganized the Rust monorepo so the Windows app and cloud services shared types. Maintained CI checks that kept document parsing separate from export logic.
+- Cut backend upload time from **423 to 144 seconds (66%)** in a 204-PDF benchmark by reusing file bytes and precomputed metadata. File hashes, sizes, and page counts matched the originals.
+- Ran the website’s CI/CD pipeline and production deployments. Verified which release served live traffic and kept the previous version ready for rollback.
+- Automated Windows installer signing, in-app updates, and smoke tests with GitHub Actions and Cloud Build.
+
+### Pariveda
+
+**Consultant** · Jun 2025 – Sep 2025
+
+I worked one-on-one with client decision-makers and led meetings to define software requirements. A client later came directly to me for follow-up engineering work.
+
+- Built websites and backend services on AWS, designed and consolidated databases, and developed APIs.
+- Refined customer-facing screens in React and TypeScript, built an admin panel for managing organizations and users, and integrated Stripe subscriptions and licensing.
+
+### University of Alabama Libraries
+
+**Team Lead, Software Engineer** · Part-time · Oct 2021 – May 2025
+
+As a student, I led software development for **20+ faculty research projects**. For one professor studying thousands of papers, I automated batch downloads, text extraction, analysis, and visualization.
+
+- Built a Python tool that found related books across **2.4 million catalog records in under 15 seconds**.
+- Created a dashboard that charted publication trends by journal, year, and country using up to **10,000 PubMed records per query**.
+- Built a FastAPI service with llama.cpp so researchers could run language models locally. Deployed a separate retrieval-augmented chatbot on the library’s development site.
+- Led **70+ technical workshops** and wrote **20+ scholarly API examples**. I coauthored this [Python tutorial on the Scopus API](https://ua-libraries-research-data-services.github.io/UALIB_ScholarlyAPI_Cookbook/python/scopus.html).
 
 ## Selected projects
 
@@ -23,8 +51,4 @@ I build production desktop applications, multi-tenant cloud services, and softwa
 - [**WhatAnimeShouldIWatch**](https://github.com/OptimumAF/WhatAnimeShouldIWatch) — SQLite ingestion and recommendation graph pipeline with TypeScript and Rust clients.
 - [**ARC Cleaner**](https://optimumaf.com/projects/arc-cleaner/) — Rust/Dioxus Windows app with API request pacing, retry, caching, diagnostics, and a local-data fallback.
 
-## Earlier work
-
-- At **Pariveda**, delivered enterprise subscription and tenant-administration workflows in React/TypeScript on AWS and became a recurring contact for client follow-on requests.
-- At the **University of Alabama Libraries**, led engineering for 20+ research projects, built a Python similarity search across 2.4 million catalog records, deployed a retrieval-augmented chatbot on the library’s development site, and built a separate local inference service.
-- **First place, PNC Fintech Challenge (2024)** — co-built a Flask and SQL budgeting assistant using OpenAI.
+**First place, PNC Fintech Challenge (2024)** — I co-built a Flask and SQL budgeting assistant using OpenAI.
